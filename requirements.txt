@@ -1,6 +1,6 @@
 streamlit
 openai-whisper
-transformers
+transformers==4.44.2
 torch
 sentencepiece
 pandas
